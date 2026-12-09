@@ -1,5 +1,5 @@
 import { type Item } from "./item.ts";
-import { Quest, QuestState, checkQuests } from './quests.ts'
+import { type Quest, QuestState, checkQuests, displayQuests } from './quests.ts'
 
 type Player = {
     level: number,
@@ -27,3 +27,4 @@ function pickup(item: Item) {
     if (item.health)
         player.health += item.health;
 }
+
