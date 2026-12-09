@@ -16,13 +16,13 @@ plan:
     game loop:
         na starcie:
             - zapytaj czy od nowa czy wczytac zapis EMPI
-            - wczytaj zapis LAURA
+            - wczytaj zapis EMPI
         loop:
             - opisz pole na ktorym jest gracz i co moze zrobi (log poporstu) EMPI
                 > MOŻE jakis random event czy cos nie wiem zalezy od pomyslu 
             - sprawdzic stan questow EMPI
             - czekaj na input od gracza EMPI
-            - zweryfikuj input EMPI
+            - zweryfikuj input LAURA AAAAAAA
             - wykonaj akcje EMPI
         akcje:
             gra:
@@ -37,7 +37,7 @@ plan:
                 - restart - tez z potwierdzeniem MIELCKI
             pomocnicze (kod):
                 - wczytaj/zapisz json LAURA
-                - zweryfikuj input AAAAAAA
-                -
+                - zweryfikuj input LAURA  AAAAAAA
+                - load_save(filename);
 
 
