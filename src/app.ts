@@ -1,4 +1,5 @@
 import { takeInput } from "./io"
+import { checkQuests } from "./quests";
 
 console.log("hello world")
 
@@ -17,8 +18,9 @@ function start() {
 }
 function loop() {
     console.log(Player.getCurrentPlaceDescription());
-
-
+    checkQuests();
+    let input: string = takeInput();
+    // TODO: do input action;
 }
 function exit() {
 
