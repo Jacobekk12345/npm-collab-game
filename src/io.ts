@@ -11,7 +11,7 @@ const rl : readline.Interface = readline.createInterface({
 
 });
 
-export async function takeInput(): Promise<string> { 
+export async function takeInput() : Promise<string> { 
     const allowedOptions: string[] = ["1", "2", "3", "4", "i", "z", "s", "w", "q"];
 
     let input : string;
