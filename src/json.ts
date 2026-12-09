@@ -1,14 +1,14 @@
 
 const jsonKey = "game-status"; // for change
 
-interface gameStatus {
+interface defaultGameStatus {
     id : number; // for change
     name : string; // for change
 }
 
 export function defaultGameStatus() {
     return {
-        version: 1
+        // health, location...
     };
 }
 
@@ -24,7 +24,7 @@ export function saveGame(): boolean {
     }
 }
 
-export function gameLoad() {
+export function gameLoad(): boolean{
     const text = localStorage.getItem(jsonKey);
     if (text === null) {
         return false;
