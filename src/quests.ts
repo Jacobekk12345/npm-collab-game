@@ -8,8 +8,8 @@ export type Quest = {
     name: string;
     state: QuestState
 }
-export function checkQuests() {
-    Player.quests.forEach((element: Quest) => {
+export function checkQuests(quests: Quest[]) {
+    quests.forEach((element: Quest) => {
         if (element.state == QuestState.NEW_FINISHED) {
             element.state = QuestState.FINISHED;
             console
