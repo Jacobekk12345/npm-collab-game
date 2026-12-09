@@ -1,0 +1,43 @@
+jest gracz
+gracz ma hp i lvl i inne staty
+jest krab ktory ma hp 
+sa miejsca i jest numerowana lista dostepnych dzialan
+sa questy
+latarnik mowi ze masz pokonac kraba i zapalic lampe, dostajesz jakis dziennik ktory ci mowi co masz zrobic i kiedy mozesz wrocic po nagrode
+sa specjalne przedmioty umozliwiajace albo ulatwiajace dalsza rozgrywke
+gracz dociera na szczyt i tam bierze mefedron jak weronika goscilo i wraca do latarnika i odbiera jakas nagrode
+dostepny jest ekwipunek dziennik zapis wczytywania i wyjscie
+
+
+
+
+plan:
+
+    game loop:
+        na starcie:
+            - zapytaj czy od nowa czy wczytac zapis EMPI
+            - wczytaj zapis EMPI
+        loop:
+            - opisz pole na ktorym jest gracz i co moze zrobi (log poporstu) EMPI
+                > MOŻE jakis random event czy cos nie wiem zalezy od pomyslu 
+            - sprawdzic stan questow EMPI
+            - czekaj na input od gracza EMPI
+            - zweryfikuj input LAURA AAAAAAA
+            - wykonaj akcje EMPI
+        akcje:
+            gra:
+                - idz (miejsce) KUBA
+                - podnies item KUBA
+                - atakuj przeciwnika KUBA
+                - questy - pokazuje jakie questy KUBA 
+            ogolne:
+                - wyjdz i zapisz - razem z potwierdzeniem zeby przypadkowo nie wyjsc MILECKI
+                - wczytaj - tez z potwierdzeniem MILECKI
+                - zapisz - MILECKI
+                - restart - tez z potwierdzeniem MIELCKI
+            pomocnicze (kod):
+                - wczytaj/zapisz json LAURA
+                - zweryfikuj input LAURA  AAAAAAA
+                - load_save(filename);
+
+

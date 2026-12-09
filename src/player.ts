@@ -1,11 +1,13 @@
-import { rekawice, type Item } from "./item"
+import { type Item } from "./item.ts";
+import { Quest, QuestState, checkQuests } from './quests.ts'
 
 type Player = {
     level: number,
     attack: number,
     health: number,
     xp: number,
-    items: Item[]
+    items: Item[],
+    quests: Quest[]
 }
 
 const player: Player = {
@@ -13,7 +15,8 @@ const player: Player = {
     attack: 1,
     health: 8,
     xp: 0,
-    items: []
+    items: [],
+    quests: []
 }
 
 function pickup(item: Item) {
