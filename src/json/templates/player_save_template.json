@@ -1,0 +1,18 @@
+{
+    "lvl": 0,
+    "attack": 0,
+    "health": 0,
+    "xp": 0,
+    "items_filenames": [
+        "",
+        "",
+        ""
+    ],
+    "quests": [
+        {
+            "quest_filename": "",
+            "quest_state": "finished/new_finished/todo"
+        }
+    ]
+
+}
