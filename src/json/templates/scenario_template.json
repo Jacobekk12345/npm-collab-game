@@ -1,0 +1,9 @@
+{
+    "name": "",
+    "start_place_index": 0,
+    "player_json": "path/to/player/json",
+    "places": [
+        "path/to/json",
+        "path/to/json"
+    ]
+}

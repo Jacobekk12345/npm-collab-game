@@ -3,6 +3,7 @@
     "attack": 0,
     "health": 0,
     "xp": 0,
+    "location": 0,
     "items_filenames": [
         "",
         "",
@@ -11,7 +12,7 @@
     "quests": [
         {
             "quest_filename": "",
-            "quest_state": "finished/new_finished/todo"
+            "quest_state": 0
         }
     ]
 

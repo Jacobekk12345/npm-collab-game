@@ -1,0 +1,19 @@
+{
+    "name": "",
+    "description": "",
+    "state": 2,
+    "conditions": [
+        {
+            "type": "item",
+            "item_filename": ""
+        },
+        {
+            "type": "location",
+            "place": "place_id"
+        },
+        {
+            "type": "enemy",
+            "enemy_filename": "path/to/enemy/filename"
+        }
+    ]
+}
