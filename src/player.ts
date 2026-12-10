@@ -19,7 +19,7 @@ class Player {
         this.quests = quests;
     }
 
-    pickupItem(item: Item) {
+    pickupItem(item: Item): void {
         this.items.push(item);
         if (item.attack)
             this.attack += item.attack;
@@ -27,7 +27,7 @@ class Player {
             this.health += item.health;
     }
 
-    go(place: Place) {
+    go(place: Place): void {
         this.location = place.id;
     }
 
