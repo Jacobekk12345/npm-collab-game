@@ -12,6 +12,7 @@ export function defaultGameStatus() {
     };
 }
 
+
 let gameStatus = defaultGameStatus();
 
 export function saveGame(): boolean {
