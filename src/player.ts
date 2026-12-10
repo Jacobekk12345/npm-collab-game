@@ -1,5 +1,5 @@
 import { type Item } from "./item.ts";
-import { type Quest } from './quests.ts'
+import { type Quest, QuestState } from './quests.ts'
 import { Place } from "./world.ts";
 
 class Player {
@@ -29,5 +29,27 @@ class Player {
 
     go(place: Place) {
         this.location = place.id;
+    }
+
+    getLocation(): number {
+        return this.location;
+    }
+    getLevel(): number {
+        return this.level;
+    }
+    getAttack(): number {
+        return this.attack;
+    }
+    getHealth(): number { 
+        return this.health;
+    }
+    getItems(): Item[] {
+        return this.items;
+    }
+    getQuests(state?: QuestState): Quest[] {
+        if (state)
+            return this.quests.filter((quest) => quest.state === state);
+        
+        return this.quests;
     }
 }
