@@ -5,8 +5,14 @@ import { displayQuests } from "./quests.ts";
 import { saveGame, gameLoad } from "./json.ts";
 
 const isFinished = false;
+const isFighting = false;
+const chestOpened = false;
 
 const player: Player = new Player(DEFAULT_INFO.location, DEFAULT_INFO.level, DEFAULT_INFO.attack, DEFAULT_INFO.health, DEFAULT_INFO.items, DEFAULT_INFO.quests);
+
+function isNumeric(str: string) {
+    return str.trim() !== "" && !isNaN(Number(str));
+}
 
 async function main() {
     let input: string = "";
@@ -19,7 +25,47 @@ async function main() {
             continue;
         }
 
-        switch(input.toLowerCase()) { // TODO: add logic for 1-4
+        if (isNumeric(input)) {
+            if (isFighting) {
+                switch(input) {
+                    case "1": {
+                        // attack
+                        break;
+                    }
+                    case "2": {
+                        // run away
+                        break;
+                    }
+                }
+            }
+            else {
+                let inputNumber = Number(input);
+                if (inputNumber > 2 && chestOpened)
+                    inputNumber += 1; // if chest is opened, move other options one down
+
+                switch(inputNumber) {
+                    case 1: {
+                        // talk
+                        break;
+                    }
+                    case 2: {
+                        // open chest
+                        break;
+                    }
+                    case 3: {
+                        // go storage
+                        break;
+                    }
+                    case 4: {
+                        // go podnoze
+                        break;
+                    }
+                }
+            }
+            continue; // dont enter the second switch
+        }
+
+        switch(input.toLowerCase()) {
             case "i": {
                 // display inventory
                 break;
