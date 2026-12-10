@@ -2,7 +2,7 @@ import { type Item } from "./item.ts";
 import { type Quest, QuestState } from './quests.ts'
 import { Place } from "./world.ts";
 
-class Player {
+export class Player {
     private location: number;
     private level: number;
     private attack: number;
