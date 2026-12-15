@@ -34,3 +34,7 @@ export async function takeInput(): Promise<string> {
 
     return input;
 }
+
+export function closeInput(): void {
+    rl.close();
+}

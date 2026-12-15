@@ -1,4 +1,4 @@
-import { takeInput } from "./io.ts";
+import { takeInput, closeInput } from "./io.ts";
 import { Player } from "./player.ts";
 import { DEFAULT_INFO } from "./json.ts";
 import { displayQuests } from "./quests.ts";
@@ -88,11 +88,12 @@ async function main() {
                 break;
             }
             case "q": {
-                break;
+                closeInput();
+                return;
             }
         }
 
-    } while (!isFinished && input === "q");
+    } while (!isFinished);
 }
 
 main();
