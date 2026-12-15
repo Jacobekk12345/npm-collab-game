@@ -1,6 +1,6 @@
 import { type Item } from "./item.ts";
 import { type Quest, QuestState } from './quests.ts'
-import { Place } from "./world.ts";
+import { type Place } from "./world.ts";
 import { Enemy } from "./enemy.ts";
 
 export class Player {

@@ -28,6 +28,8 @@ async function main() {
             continue;
         }
 
+        console.log("DEBUG: input = ", input);
+
         if (isNumeric(input)) {
             if (isFighting) {
                 switch(input) {
@@ -90,7 +92,7 @@ async function main() {
             }
         }
 
-    } while (!isFinished || input === "q");
+    } while (!isFinished && input === "q");
 }
 
 main();
