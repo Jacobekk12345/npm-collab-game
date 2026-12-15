@@ -1,6 +1,7 @@
 import { type Item } from "./item.ts";
 import { type Quest, QuestState } from './quests.ts'
 import { Place } from "./world.ts";
+import { Enemy } from "./enemy.ts";
 
 export class Player {
     private location: number;
@@ -62,5 +63,18 @@ export class Player {
             if (!item.attack && !item.health)
                 console.log("doesnt affect stats");
         });
+    }
+    fightEnemy(enemy: Enemy) {
+        enemy.takeDamage(this.attack);
+
+        console.log(`${enemy.getName()} HP: ${enemy.getHealth()}`);
+
+        if (!enemy.getIsDead()) {
+            this.health = Math.max(0, this.health - enemy.getAttack());
+            console.log(`${enemy.getName()} zadaje ci ${enemy.getAttack()}. masz teraz ${this.health} HP`);
+        }
+        else 
+            console.log(`Pokonales ${enemy.getName()}`);
+        
     }
 }

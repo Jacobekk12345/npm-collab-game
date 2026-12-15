@@ -3,6 +3,7 @@ import { Player } from "./player.ts";
 import { DEFAULT_INFO } from "./json.ts";
 import { displayQuests } from "./quests.ts";
 import { saveGame, gameLoad } from "./json.ts";
+import { Enemy } from "./enemy.ts";
 
 const isFinished = false;
 const isFighting = false;
@@ -13,6 +14,8 @@ const player: Player = new Player(DEFAULT_INFO.location, DEFAULT_INFO.level, DEF
 function isNumeric(str: string): boolean {
     return str.trim() !== "" && !isNaN(Number(str));
 }
+
+const testEnemy = new Enemy("krab", 8, 2); //test enemy
 
 async function main() {
     let input: string = "";
@@ -29,7 +32,7 @@ async function main() {
             if (isFighting) {
                 switch(input) {
                     case "1": {
-                        // attack
+                        player.fightEnemy(testEnemy);
                         break;
                     }
                     case "2": {
