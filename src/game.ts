@@ -10,7 +10,7 @@ const chestOpened = false;
 
 const player: Player = new Player(DEFAULT_INFO.location, DEFAULT_INFO.level, DEFAULT_INFO.attack, DEFAULT_INFO.health, DEFAULT_INFO.items, DEFAULT_INFO.quests);
 
-function isNumeric(str: string) {
+function isNumeric(str: string): boolean {
     return str.trim() !== "" && !isNaN(Number(str));
 }
 
@@ -67,7 +67,7 @@ async function main() {
 
         switch(input.toLowerCase()) {
             case "i": {
-                // display inventory
+                player.displayInventory();
                 break;
             }
             case "z": {

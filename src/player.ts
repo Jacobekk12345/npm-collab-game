@@ -52,4 +52,15 @@ export class Player {
         
         return this.quests;
     }
+    displayInventory(): void {
+        this.items.forEach((item, i) => {
+            console.log(`${i+1}. ${item.name}`)
+            if (item.health)
+                console.log(`\t+${item.health} health`);
+            if (item.attack)
+                console.log(`\t+${item.attack} attack`);
+            if (!item.attack && !item.health)
+                console.log("doesnt affect stats");
+        });
+    }
 }
