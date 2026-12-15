@@ -32,8 +32,7 @@ export function saveGame(): boolean {
     }
 }
 
-export function gameLoad(): boolean{
-    const text = localStorage.getItem(jsonKey);
+export function gameLoad(text: string): boolean{
     if (text === null) {
         return false;
     }

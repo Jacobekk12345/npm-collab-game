@@ -3,6 +3,7 @@ import { Player } from "./player.ts";
 import { DEFAULT_INFO } from "./json.ts";
 import { displayQuests } from "./quests.ts";
 import { saveGame, gameLoad } from "./json.ts";
+import { importFile } from "./fileManager.ts";
 
 const isFinished = false;
 const isFighting = false;
@@ -79,7 +80,8 @@ async function main() {
                 break;
             }
             case "w": {
-                gameLoad();
+                const importContent: string = await importFile();
+                gameLoad(importContent);
                 break;
             }
             case "q": {
