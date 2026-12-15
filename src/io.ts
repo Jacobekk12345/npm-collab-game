@@ -33,5 +33,9 @@ export async function takeInput() : Promise<string> {
 
 takeInput(); // for testing
 
+export async function requestInput(message: string): Promise<string> {
+    const input: string = await rl.question(`${message}: `);
 
+    return input;
+}
 

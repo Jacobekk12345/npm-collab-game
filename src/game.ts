@@ -3,7 +3,7 @@ import { Player } from "./player.ts";
 import { DEFAULT_INFO } from "./json.ts";
 import { displayQuests } from "./quests.ts";
 import { saveGame, gameLoad } from "./json.ts";
-import { importFile } from "./fileManager.ts";
+import { importFile, writeToFile } from "./fileManager.ts";
 
 const isFinished = false;
 const isFighting = false;
@@ -76,7 +76,7 @@ async function main() {
                 break;
             }
             case "s": {
-                saveGame();
+                writeToFile(""); // placeholder, use game state json
                 break;
             }
             case "w": {
